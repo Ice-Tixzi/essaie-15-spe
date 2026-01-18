@@ -1,0 +1,112 @@
+/* Fond */
+body {
+    background-image: url("image de fond.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Verdana, sans-serif;
+}
+
+/* Conteneur principal */
+.container {
+    width: 80%;
+    margin: 40px auto;
+    background-color: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Titre */
+h1 {
+    font-family: Cambria, Georgia, serif;
+    font-style: italic;
+    background-color: rgb(243, 127, 19);
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 28px;
+}
+
+/* Résumé */
+#resume {
+    font-size: 26px;
+    color: rgb(212, 170, 90);
+    margin: 25px 0;
+}
+
+/* Paragraphes */
+body {
+    background-image: url("image de fond.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Verdana, sans-serif;
+}
+
+.container {
+    width: 80%;
+    margin: 40px auto;
+    background-color: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h1 {
+    font-family: Cambria, Georgia, serif;
+    font-style: italic;
+    background-color: rgb(243, 127, 19);
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 28px;
+}
+
+#resume {
+    font-size: 26px;
+    color: rgb(212, 170, 90);
+    margin: 25px 0;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgb(14, 158, 202);
+}
+
+.image-centree {
+    display: block;
+    margin: 25px auto;
+    width: 350px;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.image-centree.petite {
+    width: 280px;
+}
+
+#liens {
+    margin: 30px 0;
+}
+
+#liens a {
+    margin: 0 10px;
+    color: darkblue;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+#liens a:hover {
+    text-decoration: underline;
+}
+
+.video-centree {
+    display: block;
+    margin: 40px auto;
+    width: 600px;
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    background-color: black;
+}
